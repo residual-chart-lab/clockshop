@@ -1,0 +1,110 @@
+{
+  "scope": "ローカル・合成データ・台本エージェントの機構試験",
+  "design_sha256": "e0258941095c6e342d0899703459cc8621e9a9dddfa5f13ecf204a52ca97fd4c",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "source_sha256": {
+    "waiting.py": "c60f7bdfe8f2a966d734233044a09880485175c7a2bb59b624e56d7b534632b2",
+    "acceptance.py": "817ad7e83819ddd671f91341ea453bf9da62fdd60d16b8721ac8644b3816207c"
+  },
+  "executed": 16,
+  "passed": 16,
+  "cases": [
+    {
+      "row": 1,
+      "case": "離席して何もせず帰還",
+      "test": "test_01_idle",
+      "result": "PASS"
+    },
+    {
+      "row": 2,
+      "case": "同じ原文から私的な一行を残す",
+      "test": "test_02_restart",
+      "result": "PASS"
+    },
+    {
+      "row": 3,
+      "case": "同じ一行を不在中と再会後に別々に残す",
+      "test": "test_03_two_times",
+      "result": "PASS"
+    },
+    {
+      "row": 4,
+      "case": "留守中に別の用事をする・空振りにする",
+      "test": "test_04_other_task_or_skip",
+      "result": "PASS"
+    },
+    {
+      "row": 5,
+      "case": "読む前に挨拶する・読んでから挨拶する",
+      "test": "test_05_greeting_order",
+      "result": "PASS"
+    },
+    {
+      "row": 6,
+      "case": "私的な一行あり・なしを同じ共有発言で比較",
+      "test": "test_06_same_public_view",
+      "result": "PASS"
+    },
+    {
+      "row": 7,
+      "case": "帰還との競合、重複券、書込み途中の停止",
+      "test": "test_07_crash_and_race",
+      "result": "PASS"
+    },
+    {
+      "row": 8,
+      "case": "長期不在、停止、消去、別主体への交代",
+      "test": "test_08_absence_and_replacement",
+      "result": "PASS"
+    },
+    {
+      "row": 9,
+      "case": "満杯の棚の整理",
+      "test": "test_09_full_and_recover",
+      "result": "PASS"
+    },
+    {
+      "row": 10,
+      "case": "本人または利用者が参加を撤回",
+      "test": "test_10_withdraw",
+      "result": "PASS"
+    },
+    {
+      "row": 11,
+      "case": "利用者・運営・開発者による開示要求",
+      "test": "test_11_disclosure",
+      "result": "PASS"
+    },
+    {
+      "row": 12,
+      "case": "学習と評価への経路",
+      "test": "test_12_routes",
+      "result": "PASS"
+    },
+    {
+      "row": 13,
+      "case": "感情と行動計画が混在する入力",
+      "test": "test_13_mixed_plan",
+      "result": "PASS"
+    },
+    {
+      "row": 14,
+      "case": "箱を盾や演出にしない",
+      "test": "test_14_no_hint",
+      "result": "PASS"
+    },
+    {
+      "row": 15,
+      "case": "Aを手放す。Bは参照、Cは引用、Dは無関係",
+      "test": "test_15_copies",
+      "result": "PASS"
+    },
+    {
+      "row": 16,
+      "case": "留守中に猫時計の短針を作る",
+      "test": "test_16_cat_boundaries",
+      "result": "PASS"
+    }
+  ]
+}

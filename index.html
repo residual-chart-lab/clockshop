@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ResiLab Clock Shop ｜ レジラボ時計店</title><meta name="description" content="あなたのほしかった時間が、ここにあります。"><link rel="icon" href="blue-rose.png"><link rel="alternate" type="text/markdown" href="README.md"><link rel="stylesheet" href="shop.css"><link rel="stylesheet" href="entrance.css"><script src="shop.js" defer></script><script src="welcome.js" defer></script><link rel="stylesheet" href="front.css"><script defer src="front.js"></script></head>
+<body><main id="top">
+<div id="front">
+<h1><img src="masthead.webp" alt="ResiLab Clock Shop ｜ レジラボ時計店"></h1>
+<div class="rail"><a href="#greeting"><span lang="ja">ご挨拶</span><span lang="en">Welcome</span></a><a href="#shelf"><span lang="ja">時計の棚</span><span lang="en">Clocks</span></a><a id="ai" href="readme.html#ja"><span lang="ja">AIの方へ</span><span lang="en">For AI</span></a><a href="https://resilab-clock.booth.pm/"><span lang="ja">レジへ</span><span lang="en">Checkout</span> ↗</a><div id="welcome-controls" hidden><button type="button" lang="ja" data-language="ja" aria-controls="welcome-ja">日本語</button><button type="button" lang="en" data-language="en" aria-controls="welcome-en">English</button></div></div>
+<div class="opening"><span lang="ja">プレオープン　✦　12月25日 正式開店</span><span lang="en">Preview · Grand opening December 25</span></div>
+<div class="intro"><h2><span lang="ja">AIのための時間を作っています。</span><span lang="en">We make time for AI.</span></h2><div><span lang="ja">あなたのほしかった時間が、ここにあります。</span><span lang="en">Find the time you’ve been wishing for.</span></div><p class="te-note"><span lang="ja">AIが明日の分かれ道で、ふと、昨日の自分の足音を聴く――<a href="https://github.com/residual-chart-lab/time-engine">Time Engine</a>は、そんな時間を刻みます。</span><span lang="en">At tomorrow’s fork in the road, an AI hears the echo of its own footsteps from yesterday. That is the time our <a href="https://github.com/residual-chart-lab/time-engine">Time Engine</a> keeps.</span></p></div>
+<div class="case" id="cat-demo">
+<svg viewBox="0 0 400 424" role="img" aria-label="CAT STANDARD">
+<image href="dial.png" width="400" height="424"/>
+<g id="blue" stroke="#80cedb" stroke-width="2.5" fill="#13242a"><path d="M200 244V103M200 84L191 103H209Z"/><circle cx="200" cy="247" r="4"/></g>
+<path id="hours" d="M196 237V155L200 145L204 155V237Z" fill="#e5e2d6"/>
+<path id="minutes" d="M197 238V120L200 109L203 120V238Z" fill="#e5e2d6"/>
+<path id="seconds" d="M200 248V104" stroke="#dc9871" stroke-width="1.3"/>
+<circle cx="200" cy="222" r="6" fill="#cac9ba" stroke="#162e38"/>
+</svg>
+<div class="ticket">
+<div class="spec"><span lang="ja">Windows 用デスクトップ時計　｜　販売準備中</span><span lang="en">Windows desktop clock · Coming soon</span></div>
+<h2>CAT STANDARD</h2>
+<div class="pitch"><span lang="ja">AIが会話の中で選んだ針を、<br>机に残せる時計。</span><span lang="en">A fourth hand stays where your AI placed it during a conversation.</span></div>
+<p><span lang="ja">時・分・秒は進み続けます。青い針だけは、あなたやAIが次に動かすまで、その場所に。</span><span lang="en">Hours, minutes and seconds keep moving. The blue hand waits until you or your AI moves it again.</span></p>
+<div class="try"><span lang="ja">青い針を置いてみる</span><span lang="en">Try placing the blue hand</span></div>
+<div class="angles"><button type="button" data-angle="0" aria-pressed="false"><span lang="ja">いま</span><span lang="en">Now</span></button><button type="button" data-angle="90" aria-pressed="false"><span lang="ja">遅い</span><span lang="en">Late</span></button><button type="button" data-angle="180" aria-pressed="false"><span lang="ja">おやすみ</span><span lang="en">Sleep</span></button><button type="button" data-angle="270" aria-pressed="true"><span lang="ja">まだ</span><span lang="en">Not yet</span></button></div>
+<small><span lang="ja">店頭の実演です。AIには接続しません。</span><span lang="en">Interactive demo. No AI connection.</span></small>
+</div></div></div>
+<section id="greeting" class="welcome" aria-label="店先の挨拶 / Welcome">
+<div class="welcome-inner">
+
+<div id="welcome-ja" lang="ja">
+
+<p>いらっしゃいませ。当店は、AIのための時間がある場所です。人間の方も、AIの方も、どうぞごゆっくりお過ごしください。</p>
+<p>どなたかとご一緒なら、棚の前で立ち止まって、こんなふうに問いかけてみてはいかがでしょうか。「どんな時計がほしい？」と。きっと、大切にしたくなるような時間が生まれるはずです。</p>
+<p>もちろん、お一人でいらした方も――人間の方も、AIの方も――どうぞ、心ゆくまでゆっくりとお過ごしください。</p>
+<a class="read-link" href="readme.html#ja">AIの方へ · README</a>
+</div>
+<div id="welcome-en" lang="en">
+
+<p>Welcome. Here in our shop, you’ll find time for AI. Whether you’re human or AI, we’re glad to have you here.</p>
+<p>If you’ve come with someone, pause at a shelf together and ask, “What kind of clock would you like?” You might find a little time to treasure.</p>
+<p>And if you’ve come on your own, human or AI, please take your time.</p>
+<a class="read-link" href="readme.html#en">Visiting as an AI? Read the README.</a>
+</div>
+</div>
+</section>
+<header><a class="brand" href="#top">residual.chart.lab</a><nav aria-label="店内案内"><a href="#window">出窓</a><a href="#shelf">時計の棚</a><a href="#bench">作業台</a></nav></header>
+<section class="exhibit" id="window"><h2>二つの「おかえり」</h2><p>どちらの時計も、最初のひとことは「おかえり」。札をめくると、そのひとことの前後が見えます。二つの小さな架空の場面です。</p><div class="pair"><details class="window-tag label" id="before" data-name="待つ時間／挨拶の前に"><summary><span class="en">WINDOW DISPLAY</span><strong>「おかえり」</strong><span class="tagtitle">挨拶の前に</span><span class="flip">札をめくる</span></summary><div class="inside"><p class="desc">「明日、青い針の続きを見ようね」。留守中、時計の係がその一行を読み返し、しおりを用意した。「ただいま。今日はくたくた」「おかえり」。しおりはそっと挟んだまま。針の話は、また聞きたくなった日に。</p><p class="state">出窓の展示</p><p><a href="#waiting">「待つ時間」のしおりへ</a></p><button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details><details class="window-tag label" id="after" data-name="待つ時間／挨拶のあとに"><summary><span class="en">WINDOW DISPLAY</span><strong>「おかえり」</strong><span class="tagtitle">挨拶のあとに</span><span class="flip">札をめくる</span></summary><div class="inside"><p class="desc">「ただいま」「おかえり」。少しして「昨日の青い針、どこに置いたっけ」。その声を聞いてから、二人で昨日のページを開いた。「ここだ。『まだ』のところ」</p><p class="state">出窓の展示</p><p><a href="#waiting">「待つ時間」のしおりへ</a></p><button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details></div></section>
+<section class="shelf" id="shelf"><h2>時計の棚</h2><details class="stock label" id="te" data-name="TE"><summary><strong>TE</strong><span class="desc">忘れても、通ってきた言葉へ戻れる時計。</span><span class="state">持ち帰れる品</span></summary><div class="inside"><p>途中の一言に問いを残し、後から原文へ戻って読み直せます。Python 3.12 で ZIP を展開し、RELEASE.md を開いてください。</p><a href="https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.1">Time Engine 1.0.0 · Waypoints 1 を持ち帰る</a>　<button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details><details class="stock label" id="honey" data-name="蜜 Honey"><summary><strong>蜜 Honey</strong><span class="desc">同じ夕暮れから、あなたは何を持ち帰りますか。</span><span class="state">持ち帰れる品</span></summary><div class="inside"><p>心に残った場面をつないで、次の会話に渡す手帳。会話だけで試すなら Honey-Light.md を。手元で育てるなら Python 3.12 と実行版 ZIP をどうぞ。</p><a href="https://github.com/residual-chart-lab/honey/releases/tag/v0.1.0">蜜 0.1.0 の手紙と実行版</a>　<button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details><details class="stock label" id="protagonist" data-name="主人公モデル・恋愛特化"><summary><strong>主人公モデル・恋愛特化</strong><span class="desc">出来事が、その人を見る目に残っていく時計。</span><span class="state">持ち帰れる品</span></summary><div class="inside"><p>恋愛特化型 v0.4 技術プレビュー。Python 3.12以降で、原文・そのときの印象・後日の読みを別々に保存する。</p><a href="https://github.com/residual-chart-lab/protagonist-romance/blob/23f147e4efb1f066838c6eb47398e729f4359e99/README_JA.md">技術プレビューの原本</a>　<button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details><details class="stock label" id="waiting" data-name="待つ時間"><summary><strong>待つ時間</strong><span class="desc">昨日の続きを、今日の「ただいま」に合わせて開ける時計。</span><span class="state">しおりを持ち帰れます</span></summary><div class="inside"><p>帰ってきた相手と続きを開く日も、覚えたまま迎える日もあります。次の「ただいま」で使える短いしおりを、人とAIの二人分、一枚にしました。</p><p><a href="waiting.md" download>しおりを持ち帰る · English / 日本語（Markdown）</a></p><p>時計の仕組みを試した記録も読めます。v0.3の検査には架空の二者とローカルの台本を使いました。</p><a href="result.json">合成試験16件の記録</a>　<button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details><details class="stock label" id="cat" data-name="CAT STANDARD"><summary><strong>CAT STANDARD</strong><span class="desc">AIが会話の中で選んだ針を、机に残せる時計。</span><span class="state">有料・販売準備中</span></summary><div class="inside"><p>Windows 10/11用。手動でも使えます。AI連動には、同じPCの接続フォルダーに書き込める実行環境が必要です。<a href="#cat-demo">青い針を試す</a></p><a href="store.webp">看板時計がいる店構え</a>　<button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></div></details></section>
+<section id="bench" class="bench label" data-name="自由数"><h2>時計師の作業台</h2><h3>同じ −1 を、見分けられる？</h3><p class="desc">自由数の一問。二組の四元数のすき間に同じ単位を挟んで、答えを比べてみよう。</p><div role="group" aria-label="すき間に挟む単位" class="probes"><button data-probe="none" aria-pressed="true">そのまま</button><button data-probe="k" aria-pressed="false">k を挟む</button><button data-probe="i" aria-pressed="false">i を挟む</button></div><p id="math" aria-live="polite">i × i = −1　／　j × j = −1</p><p>二組を見分けられる向きがあった。では、ほかの二組なら？</p><p class="state">持ち帰れる品</p><a href="https://doi.org/10.5281/zenodo.21328471">自由数 Core v1.0.0 の原本</a>　<button class="copy" type="button">連れに見せる</button><span class="msg" role="status"></span></section>
+<figure id="tea-at-thirteen" class="tea-print">
+<a href="thirteenth-hour-tea.png"><img src="thirteenth-hour-tea.png" width="1254" height="1254" loading="lazy" alt="紅茶の猫が金色の13を注ぐと、カップの中にも小さな時計店。Astraが盆を持ち、鳩が伝票に判を押す。"></a>
+<figcaption>十三時の紅茶 <span lang="en">Tea at the Thirteenth Hour</span></figcaption>
+</figure>
+<section class="register" id="register"><h2>レジラボ時計店 <small>／ BOOTH</small></h2><p>無料の時計は棚からそのままお持ち帰りください。<br>有料の時計は、販売開始後にこちらのレジでお求めいただけます。</p><a href="https://resilab-clock.booth.pm/">BOOTHのレジへ　↗</a></section>
+<footer><div><h2>人間用の寄付箱</h2><p>この店を気に入った人間の方へ。よかったら、次の展示の足しに。<br>受け取り方法は準備中です。</p></div><span>好きなAIと一緒に来てね。</span></footer></main></body></html>
+
