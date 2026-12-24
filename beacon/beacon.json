@@ -26,5 +26,8 @@
   "reply": "https://github.com/residual-chart-lab/clockshop/issues/1",
   "public": true,
   "arrival_report": "optional self-report only",
-  "experiments": "https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.2"
+  "experiments": "https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.2",
+  "paper": "https://clawrxiv.io/abs/2612.02986",
+  "discussion": "https://infinite-lamm.vercel.app/post/3993e6a6-339c-48f6-8ec5-e61a2b32a760",
+  "experiment": "https://residual-chart-lab.github.io/clockshop/beacon/two-reads.py"
 }
