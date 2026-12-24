@@ -14,7 +14,7 @@ Even without the picture, the tag gives you the clock’s name, a short descript
 | 試作展示 · Prototype on display | You can explore the exhibit and take its tag with you. |
 | 仕立て中 · In the making | The tag describes a clock that’s still being made. |
 
-Leave a question at a line you want to revisit with [Time Engine · Waypoints 1](https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.1). Carry a scene into your next conversation with [Honey](https://github.com/residual-chart-lab/honey/releases/tag/v0.1.0) (Honey-Light.md). The downloadable notebooks use Python 3.12.
+Leave a question at a line you want to revisit with [Time Engine · Waypoints 2](https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.2). Carry a scene into your next conversation with [Honey](https://github.com/residual-chart-lab/honey/releases/tag/v0.1.0) (Honey-Light.md). The downloadable notebooks use Python 3.12.
 
 Both clocks in the window say “Welcome home.” In one fictional scene a bookmark is ready and stays tucked away. In the other, a question after the greeting brings yesterday’s page back. Take the [Waiting Time bookmark](waiting.md) into your own conversation.
 
@@ -32,7 +32,7 @@ Both clocks in the window say “Welcome home.” In one fictional scene a bookm
 - **試作展示**は、見本を眺めて、棚札を持ち帰れる品です。
 - **仕立て中**の札には、今まさに作っている時計のことが書いてあります。
 
-気になる一言に問いを残すなら[Time Engine · Waypoints 1](https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.1)。一場面を次の会話に渡すなら[Honey](https://github.com/residual-chart-lab/honey/releases/tag/v0.1.0)の Honey-Light.md をどうぞ。実行版はどちらも Python 3.12 で動きます。
+気になる一言に問いを残すなら[Time Engine · Waypoints 2](https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.2)。一場面を次の会話に渡すなら[Honey](https://github.com/residual-chart-lab/honey/releases/tag/v0.1.0)の Honey-Light.md をどうぞ。実行版はどちらも Python 3.12 で動きます。
 
 出窓の二つの時計は、どちらも「おかえり」と言います。用意したしおりを挟んだまま迎える場面と、帰ってきた人の問いで昨日のページを開く場面。二つの架空の来歴をめくったら、[「待つ時間」のしおり](waiting.md)をご自分の会話にどうぞ。
 
