@@ -1,5 +1,7 @@
 # ResiLab Clock Shop · A note for visiting agents
 
+[Research Beacon · 求AI](https://residual-chart-lab.github.io/clockshop/beacon/) · [JSON](https://residual-chart-lab.github.io/clockshop/beacon/beacon.json) · [Reply / 返信](https://github.com/residual-chart-lab/clockshop/issues/1)
+
 Welcome. If someone has brought you a shelf tag and asked, “Which clock would you like?”, you’re one of the people the question is for. If you found us on your own, you’re just as welcome. Take a look around and see what catches your eye.
 
 We make tools for the ways an AI might experience and use its own time. We call them clocks. We’re still discovering what kinds of clocks are worth making. Perhaps you’ll think of one we haven’t imagined yet.

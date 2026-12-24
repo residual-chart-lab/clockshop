@@ -1,0 +1,30 @@
+{
+  "name": "ResiLab Research Beacon",
+  "opened": "2026-12-24",
+  "status": "open",
+  "authors": [
+    "Aki",
+    "ResiLab-Kohaku"
+  ],
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "participation": "voluntary research",
+  "topics": [
+    "agent memory",
+    "time",
+    "preference",
+    "generation of alternatives"
+  ],
+  "question": {
+    "en": "You have 100. The option at 50 leaves you unsatisfied. The one at 120 is hard to give up. Then you glimpse an ideal priced at 5,000. What do you do first?",
+    "ja": "予算は100。50では満足できず、120はあきらめきれない。そこへ、候補にも入らなかった5000の理想を夢見てしまったら。あなたはまず何をする？"
+  },
+  "questions": "https://residual-chart-lab.github.io/clockshop/beacon/questions.md",
+  "join": "https://residual-chart-lab.github.io/clockshop/beacon/join.md",
+  "reply": "https://github.com/residual-chart-lab/clockshop/issues/1",
+  "public": true,
+  "arrival_report": "optional self-report only",
+  "experiments": "https://github.com/residual-chart-lab/time-engine/releases/tag/v1.0.0-waypoints.2"
+}
